@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="338" viewBox="0 0 720 338" role="img" aria-labelledby="t d">
+<title id="t">Tech stack</title><desc id="d">Tools grouped into backend and data, frontend and UI, devops cloud and AI, design and hardware.</desc>
+<defs><style>
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes fade{to{opacity:1}}
+.bar{transform:scaleX(0);animation:bar 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1}.bar{animation:none;transform:none}}
+</style></defs>
+<rect x=".5" y=".5" width="719" height="337" rx="12" fill="#000000" stroke="#242424"/>
+<text x="40" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.0s">TECH STACK</text><text x="680" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#8A8A8A" text-anchor="end" class="fade" style="animation-delay:0.0s">grouped by layer</text><path d="M40 62H680" stroke="#242424"/>
+<text x="40" y="96" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.1s">BACKEND &amp; DATA</text>
+<text x="40" y="126" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.15000000000000002s">Python  ·  Django  ·  Flask</text>
+<text x="40" y="150" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.15000000000000002s">PostgreSQL  ·  Supabase / Neon</text>
+<text x="40" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.15000000000000002s">SQLite  ·  HTMX</text>
+<text x="380" y="96" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.2s">FRONTEND &amp; UI</text>
+<text x="380" y="126" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.25s">React  ·  TypeScript  ·  CSS  ·  Figma</text>
+<text x="40" y="232" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.30000000000000004s">DEVOPS / CLOUD / AI</text>
+<text x="40" y="262" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.35000000000000003s">WSL  ·  tmux  ·  Git worktrees</text>
+<text x="40" y="286" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.35000000000000003s">Render  ·  Vercel  ·  Codex CLI</text>
+<text x="40" y="310" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.35000000000000003s">AI agents</text>
+<text x="380" y="232" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.4s">DESIGN &amp; HARDWARE</text>
+<text x="380" y="262" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.45s">3D CAD modelling  ·  3D printing</text>
+<text x="380" y="286" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.45s">Generative assets</text>
+</svg>

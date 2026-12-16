@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-labelledby="t d">
+<title id="t">Active builds</title><desc id="d">Two active projects: CCTV Camera Finder and the Cybersecurity Lab.</desc>
+<defs><style>
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes fade{to{opacity:1}}
+.bar{transform:scaleX(0);animation:bar 1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes bar{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1}.bar{animation:none;transform:none}}
+</style></defs>
+<rect x=".5" y=".5" width="719" height="339" rx="12" fill="#000000" stroke="#242424"/>
+<text x="40" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.0s">ACTIVE BUILDS</text><text x="680" y="48" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#8A8A8A" text-anchor="end" class="fade" style="animation-delay:0.0s">currently working on</text><path d="M40 62H680" stroke="#242424"/>
+<text x="40" y="102" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600" fill="#FFFFFF" class="fade" style="animation-delay:0.1s">CCTV Camera Finder</text>
+<text x="40" y="124" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" class="fade" style="animation-delay:0.1s">Python  /  Recon  /  OSINT</text>
+<text x="40" y="154" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#C8C8C8" class="fade" style="animation-delay:0.15000000000000002s">Finds exposed IP cameras on networks you own,</text>
+<text x="40" y="175" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#C8C8C8" class="fade" style="animation-delay:0.15000000000000002s">via local WLAN scan + Shodan lookups. Read-only.</text>
+<text x="424" y="104" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.1s">MILESTONE</text>
+<text x="424" y="125" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.1s">v1 shipped, tested on my own LAN</text>
+<text x="424" y="156" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.1s">NEXT</text>
+<text x="424" y="177" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#C8C8C8" class="fade" style="animation-delay:0.1s">tunable --timeout flag</text>
+<path d="M40 194H680" stroke="#242424"/>
+<text x="40" y="234" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600" fill="#FFFFFF" class="fade" style="animation-delay:0.25s">Cybersecurity Lab</text>
+<text x="40" y="256" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#8A8A8A" class="fade" style="animation-delay:0.25s">10 categories  /  96 project slots</text>
+<text x="40" y="286" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#C8C8C8" class="fade" style="animation-delay:0.3s">Hands-on lab where each security topic gets</text>
+<text x="40" y="307" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#C8C8C8" class="fade" style="animation-delay:0.3s">a small working tool, built one at a time.</text>
+<text x="424" y="236" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.25s">MILESTONE</text>
+<text x="424" y="257" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" class="fade" style="animation-delay:0.25s">mapped, first tools live</text>
+<text x="424" y="288" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#8A8A8A" letter-spacing="1.6" class="fade" style="animation-delay:0.25s">NEXT</text>
+<text x="424" y="309" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#C8C8C8" class="fade" style="animation-delay:0.25s">more tools per category</text>
+</svg>
